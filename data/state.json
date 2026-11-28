@@ -1481,6 +1481,44 @@
       "source": "Product Hunt",
       "sourceUrl": "https://www.producthunt.com/products/ploid",
       "editor": "rules"
+    },
+    {
+      "id": "stacktrace-real-time-steering-and-guardrails-for-ai-agents",
+      "date": "2026-11-28",
+      "category": "AGENTS",
+      "domain": "AUTONOMY",
+      "reach": 2,
+      "leap": 3,
+      "replace": 4,
+      "tool": "Stacktrace",
+      "url": "https://www.producthunt.com/products/stacktrace",
+      "headline": "STACKTRACE: REAL-TIME STEERING AND GUARDRAILS FOR AI AGENTS",
+      "desc": "Real-time steering and guardrails for AI agents",
+      "means": "THE BORING HALF OF YOUR TO-DO LIST JUST GOT A ROBOT",
+      "boss": "Repetitive clicking",
+      "script": "WARNING! WARNING! Stacktrace just dropped a new power! Stacktrace: Real-time steering and guardrails for AI agents! That means THE BORING HALF OF YOUR TO-DO LIST JUST GOT A ROBOT! Repetitive clicking? DEFEATED! THE CROWD GOES WILD!",
+      "source": "Product Hunt",
+      "sourceUrl": "https://www.producthunt.com/products/stacktrace",
+      "editor": "rules"
+    },
+    {
+      "id": "opencrawl-multiplayer-for-your-coding-agents",
+      "date": "2026-11-28",
+      "category": "CODING",
+      "domain": "CODING",
+      "reach": 2,
+      "leap": 2,
+      "replace": 3,
+      "tool": "OpenCrawl",
+      "url": "https://www.producthunt.com/products/opencrawl",
+      "headline": "OPENCRAWL: MULTIPLAYER FOR YOUR CODING AGENTS",
+      "desc": "OpenCrawl: Multiplayer for your coding agents",
+      "means": "YOU CAN SHIP FASTER THAN EVER",
+      "boss": "Endless debugging sessions",
+      "script": "Hold onto your controllers! OpenCrawl just dropped a new power! OpenCrawl: Multiplayer for your coding agents! That means YOU CAN SHIP FASTER THAN EVER! Endless debugging sessions? DEFEATED! LEVEL UP!",
+      "source": "Product Hunt",
+      "sourceUrl": "https://www.producthunt.com/products/opencrawl",
+      "editor": "rules"
     }
   ],
   "seen": [
@@ -2404,7 +2442,21 @@
     "https://www.producthunt.com/products/ploid",
     "https://www.producthunt.com/products/form-action-store",
     "https://www.producthunt.com/products/onset",
-    "https://diseasescuredbyai.com/"
+    "https://diseasescuredbyai.com/",
+    "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+    "https://cs.stanford.edu/~knuth/moratorium.html",
+    "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+    "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+    "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+    "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+    "https://www.producthunt.com/products/opencrawl",
+    "https://www.producthunt.com/products/stacktrace",
+    "https://www.producthunt.com/products/rankthesearch",
+    "https://www.producthunt.com/products/wender",
+    "https://www.producthunt.com/products/nova-26"
   ],
-  "lastRun": "2026-11-27T21:44:27+00:00"
+  "lastRun": "2026-11-28T20:39:49+00:00"
 }

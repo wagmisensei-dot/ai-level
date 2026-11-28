@@ -1,0 +1,40 @@
+[
+  {
+    "id": "stacktrace-real-time-steering-and-guardrails-for-ai-agents",
+    "date": "2026-11-28",
+    "category": "AGENTS",
+    "domain": "AUTONOMY",
+    "reach": 2,
+    "leap": 3,
+    "replace": 4,
+    "tool": "Stacktrace",
+    "url": "https://www.producthunt.com/products/stacktrace",
+    "headline": "STACKTRACE: REAL-TIME STEERING AND GUARDRAILS FOR AI AGENTS",
+    "desc": "Real-time steering and guardrails for AI agents",
+    "means": "THE BORING HALF OF YOUR TO-DO LIST JUST GOT A ROBOT",
+    "boss": "Repetitive clicking",
+    "script": "WARNING! WARNING! Stacktrace just dropped a new power! Stacktrace: Real-time steering and guardrails for AI agents! That means THE BORING HALF OF YOUR TO-DO LIST JUST GOT A ROBOT! Repetitive clicking? DEFEATED! THE CROWD GOES WILD!",
+    "source": "Product Hunt",
+    "sourceUrl": "https://www.producthunt.com/products/stacktrace",
+    "editor": "rules"
+  },
+  {
+    "id": "opencrawl-multiplayer-for-your-coding-agents",
+    "date": "2026-11-28",
+    "category": "CODING",
+    "domain": "CODING",
+    "reach": 2,
+    "leap": 2,
+    "replace": 3,
+    "tool": "OpenCrawl",
+    "url": "https://www.producthunt.com/products/opencrawl",
+    "headline": "OPENCRAWL: MULTIPLAYER FOR YOUR CODING AGENTS",
+    "desc": "OpenCrawl: Multiplayer for your coding agents",
+    "means": "YOU CAN SHIP FASTER THAN EVER",
+    "boss": "Endless debugging sessions",
+    "script": "Hold onto your controllers! OpenCrawl just dropped a new power! OpenCrawl: Multiplayer for your coding agents! That means YOU CAN SHIP FASTER THAN EVER! Endless debugging sessions? DEFEATED! LEVEL UP!",
+    "source": "Product Hunt",
+    "sourceUrl": "https://www.producthunt.com/products/opencrawl",
+    "editor": "rules"
+  }
+]
