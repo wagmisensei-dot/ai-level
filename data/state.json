@@ -2469,6 +2469,25 @@
       "source": "Hugging Face Blog",
       "sourceUrl": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
       "editor": "rules"
+    },
+    {
+      "id": "nemotron-3-5-decision-intelligent-decision-making-for-ai-age",
+      "date": "2026-12-16",
+      "category": "AGENTS",
+      "domain": "AUTONOMY",
+      "reach": 2,
+      "leap": 2,
+      "replace": 4,
+      "tool": "Nemotron 3.5 Decision",
+      "url": "https://www.producthunt.com/products/nvidia",
+      "headline": "NEMOTRON 3.5 DECISION: INTELLIGENT DECISION-MAKING FOR AI AGENTS",
+      "desc": "Intelligent Decision-Making for AI Agents",
+      "means": "AI CAN NOW DO MORE OF THE CLICKING FOR YOU",
+      "boss": "Copy-paste busywork",
+      "script": "Ladies and gentlemen! Nemotron 3.5 Decision just dropped a new power! Nemotron 3.5 Decision: Intelligent Decision-Making for AI Agents! That means AI CAN NOW DO MORE OF THE CLICKING FOR YOU! Copy-paste busywork? DEFEATED! THE CROWD GOES WILD!",
+      "source": "Product Hunt",
+      "sourceUrl": "https://www.producthunt.com/products/nvidia",
+      "editor": "rules"
     }
   ],
   "seen": [
@@ -4011,7 +4030,34 @@
     "https://openai.com/index/enterprise-ai-in-2027",
     "https://nu-mcp.nubank.com.br/?lang=en",
     "https://huggingface.co/blog/diffusersjs",
-    "https://huggingface.co/blog/phonon-small"
+    "https://huggingface.co/blog/phonon-small",
+    "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+    "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+    "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+    "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+    "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+    "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+    "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+    "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+    "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+    "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+    "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+    "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+    "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+    "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+    "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "https://www.producthunt.com/products/clypy",
+    "https://www.producthunt.com/products/insta-360",
+    "https://www.producthunt.com/products/opendive-2",
+    "https://www.producthunt.com/products/nvidia",
+    "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "https://huggingface.co/blog/tokenizers-v1-release",
+    "https://www.producthunt.com/products/validere",
+    "https://www.producthunt.com/products/cra",
+    "https://www.producthunt.com/products/geekflare-api"
   ],
-  "lastRun": "2026-12-16T06:12:12+00:00"
+  "lastRun": "2026-12-16T21:27:47+00:00"
 }

@@ -42,6 +42,25 @@ window.POWERUP_DATA = {
       "source": "Hugging Face Blog",
       "sourceUrl": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
       "editor": "rules"
+    },
+    {
+      "id": "nemotron-3-5-decision-intelligent-decision-making-for-ai-age",
+      "date": "2026-12-16",
+      "category": "AGENTS",
+      "domain": "AUTONOMY",
+      "reach": 2,
+      "leap": 2,
+      "replace": 4,
+      "tool": "Nemotron 3.5 Decision",
+      "url": "https://www.producthunt.com/products/nvidia",
+      "headline": "NEMOTRON 3.5 DECISION: INTELLIGENT DECISION-MAKING FOR AI AGENTS",
+      "desc": "Intelligent Decision-Making for AI Agents",
+      "means": "AI CAN NOW DO MORE OF THE CLICKING FOR YOU",
+      "boss": "Copy-paste busywork",
+      "script": "Ladies and gentlemen! Nemotron 3.5 Decision just dropped a new power! Nemotron 3.5 Decision: Intelligent Decision-Making for AI Agents! That means AI CAN NOW DO MORE OF THE CLICKING FOR YOU! Copy-paste busywork? DEFEATED! THE CROWD GOES WILD!",
+      "source": "Product Hunt",
+      "sourceUrl": "https://www.producthunt.com/products/nvidia",
+      "editor": "rules"
     }
   ],
   "history": [
