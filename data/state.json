@@ -2659,6 +2659,25 @@
       "source": "TechCrunch AI",
       "sourceUrl": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
       "editor": "rules"
+    },
+    {
+      "id": "eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-la",
+      "date": "2026-12-19",
+      "category": "AGENTS",
+      "domain": "AUTONOMY",
+      "reach": 4,
+      "leap": 3,
+      "replace": 3,
+      "tool": "Google",
+      "url": "https://gemini.google.com",
+      "headline": "EFF CALLS ON GOOGLE TO LET EVERYONE TURN OFF AI IN SEARCH, LAUNCHES AN",
+      "desc": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "means": "THE BORING HALF OF YOUR TO-DO LIST JUST GOT A ROBOT",
+      "boss": "Copy-paste busywork",
+      "script": "Attention, players! Google just dropped a new power! EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension! That means THE BORING HALF OF YOUR TO-DO LIST JUST GOT A ROBOT! Copy-paste busywork? DEFEATED! NEW POWER UNLOCKED!",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "editor": "rules"
     }
   ],
   "seen": [
@@ -4332,7 +4351,29 @@
     "https://www.producthunt.com/products/bombastra",
     "https://www.producthunt.com/products/open-racer-sim",
     "https://www.producthunt.com/products/murshid-browser",
-    "https://www.producthunt.com/products/openqodex"
+    "https://www.producthunt.com/products/openqodex",
+    "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+    "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+    "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+    "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+    "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+    "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+    "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+    "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+    "https://twitter.com/NeelNanda5/status/2134011578966216936",
+    "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+    "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+    "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+    "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+    "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+    "https://news.ycombinator.com/item?id=50954030",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "https://openai.com/index/introducing-gpt-live-1-2/",
+    "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+    "https://openai.com/index/human-oversight-of-ai-research",
+    "https://hamel.dev/blog/posts/benchmarks/"
   ],
-  "lastRun": "2026-12-18T17:57:02+00:00"
+  "lastRun": "2026-12-19T17:24:53+00:00"
 }
