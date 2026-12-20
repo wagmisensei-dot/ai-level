@@ -2678,6 +2678,25 @@
       "source": "TechCrunch AI",
       "sourceUrl": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
       "editor": "rules"
+    },
+    {
+      "id": "tarry-a-personal-assistant-that-runs-the-ai-on-your-own-pc",
+      "date": "2026-12-20",
+      "category": "RESEARCH",
+      "domain": "KNOWLEDGE",
+      "reach": 2,
+      "leap": 2,
+      "replace": 2,
+      "tool": "Tarry",
+      "url": "https://www.producthunt.com/products/tarry",
+      "headline": "TARRY: A PERSONAL ASSISTANT THAT RUNS THE AI ON YOUR OWN PC",
+      "desc": "A personal assistant that runs the AI on your own PC",
+      "means": "ANSWERS GET FASTER AND BETTER",
+      "boss": "Not knowing the answer",
+      "script": "Hold onto your controllers! Tarry just dropped a new power! Tarry: A personal assistant that runs the AI on your own PC! That means ANSWERS GET FASTER AND BETTER! Not knowing the answer? DEFEATED! LEVEL UP!",
+      "source": "Product Hunt",
+      "sourceUrl": "https://www.producthunt.com/products/tarry",
+      "editor": "rules"
     }
   ],
   "seen": [
@@ -4373,7 +4392,15 @@
     "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
     "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
     "https://openai.com/index/human-oversight-of-ai-research",
-    "https://hamel.dev/blog/posts/benchmarks/"
+    "https://hamel.dev/blog/posts/benchmarks/",
+    "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+    "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+    "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "https://www.producthunt.com/products/tarry",
+    "https://simonwillison.net/2026/Dec/19/datasette-io/",
+    "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+    "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
   ],
-  "lastRun": "2026-12-19T17:24:53+00:00"
+  "lastRun": "2026-12-20T17:33:53+00:00"
 }
