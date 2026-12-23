@@ -1,0 +1,40 @@
+[
+  {
+    "id": "lelu-guardrails-for-claude-code-codex-and-ai-agents",
+    "date": "2026-12-23",
+    "category": "CODING",
+    "domain": "CODING",
+    "reach": 3,
+    "leap": 2,
+    "replace": 3,
+    "tool": "Lelu",
+    "url": "https://www.producthunt.com/products/lelu-ai",
+    "headline": "LELU: GUARDRAILS FOR CLAUDE CODE, CODEX AND AI AGENTS",
+    "desc": "Guardrails for Claude Code, Codex and AI Agents",
+    "means": "YOU CAN SHIP FASTER THAN EVER",
+    "boss": "Endless debugging sessions",
+    "script": "Hold onto your controllers! Lelu just dropped a new power! Lelu: Guardrails for Claude Code, Codex and AI Agents! That means YOU CAN SHIP FASTER THAN EVER! Endless debugging sessions? DEFEATED! LEVEL UP!",
+    "source": "Product Hunt",
+    "sourceUrl": "https://www.producthunt.com/products/lelu-ai",
+    "editor": "rules"
+  },
+  {
+    "id": "musicxml-singer-hear-every-choir-part-sung-by-you-or-by-your",
+    "date": "2026-12-23",
+    "category": "AUDIO",
+    "domain": "CREATIVE",
+    "reach": 2,
+    "leap": 2,
+    "replace": 3,
+    "tool": "MusicXML Singer",
+    "url": "https://www.producthunt.com/products/musicxml-singer",
+    "headline": "MUSICXML SINGER: HEAR EVERY CHOIR PART SUNG, BY YOU OR BY YOUR AI AGENT",
+    "desc": "Hear every choir part sung, by you or by your AI agent",
+    "means": "YOUR WILDEST IDEA IS NOW ONE SENTENCE AWAY",
+    "boss": "Stock content subscriptions",
+    "script": "Attention, players! MusicXML Singer just dropped a new power! MusicXML Singer: Hear every choir part sung, by you or by your AI agent! That means YOUR WILDEST IDEA IS NOW ONE SENTENCE AWAY! Stock content subscriptions? DEFEATED! NEW POWER UNLOCKED!",
+    "source": "Product Hunt",
+    "sourceUrl": "https://www.producthunt.com/products/musicxml-singer",
+    "editor": "rules"
+  }
+]
