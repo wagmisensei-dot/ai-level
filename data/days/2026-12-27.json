@@ -1,0 +1,40 @@
+[
+  {
+    "id": "elevenlabs-voice-design-v4-create-realistic-ai-voices-from-a",
+    "date": "2026-12-27",
+    "category": "IMAGE",
+    "domain": "LANGUAGE",
+    "reach": 2,
+    "leap": 2,
+    "replace": 2,
+    "tool": "ElevenLabs Voice Design v4",
+    "url": "https://www.producthunt.com/products/elevenlabs-academy",
+    "headline": "ELEVENLABS VOICE DESIGN V4: CREATE REALISTIC AI VOICES FROM A SIMPLE TEXT DESCRIPTION",
+    "desc": "Create realistic AI voices from a simple text description",
+    "means": "LANGUAGE BARRIERS JUST GOT SMALLER",
+    "boss": "Language barriers",
+    "script": "Ladies and gentlemen! ElevenLabs Voice Design v4 just dropped a new power! ElevenLabs Voice Design v4: Create realistic AI voices from a simple text description! That means LANGUAGE BARRIERS JUST GOT SMALLER! Language barriers? DEFEATED! THE CROWD GOES WILD!",
+    "source": "Product Hunt",
+    "sourceUrl": "https://www.producthunt.com/products/elevenlabs-academy",
+    "editor": "rules"
+  },
+  {
+    "id": "kineforge-walker-watch-a-small-robot-learn-to-walk-live-in-y",
+    "date": "2026-12-27",
+    "category": "ROBOTICS",
+    "domain": "PHYSICAL",
+    "reach": 2,
+    "leap": 2,
+    "replace": 3,
+    "tool": "KineForge Walker",
+    "url": "https://www.producthunt.com/products/kineforge-walker",
+    "headline": "KINEFORGE WALKER: WATCH A SMALL ROBOT LEARN TO WALK, LIVE IN YOUR BROWSER",
+    "desc": "Watch a small robot learn to walk, live in your browser",
+    "means": "AI IS LEARNING TO USE ITS HANDS",
+    "boss": "Repetitive physical tasks",
+    "script": "Breaking news from the arena! KineForge Walker just dropped a new power! KineForge Walker: Watch a small robot learn to walk, live in your browser! That means AI IS LEARNING TO USE ITS HANDS! Repetitive physical tasks? DEFEATED! THE CROWD GOES WILD!",
+    "source": "Product Hunt",
+    "sourceUrl": "https://www.producthunt.com/products/kineforge-walker",
+    "editor": "rules"
+  }
+]
