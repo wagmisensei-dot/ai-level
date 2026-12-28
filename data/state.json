@@ -3153,6 +3153,25 @@
       "source": "Product Hunt",
       "sourceUrl": "https://www.producthunt.com/products/kineforge-walker",
       "editor": "rules"
+    },
+    {
+      "id": "visiongrep-grep-for-images-built-for-ai-agents",
+      "date": "2026-12-28",
+      "category": "IMAGE",
+      "domain": "CREATIVE",
+      "reach": 2,
+      "leap": 2,
+      "replace": 3,
+      "tool": "visiongrep",
+      "url": "https://www.producthunt.com/products/visiongrep",
+      "headline": "VISIONGREP: GREP FOR IMAGES, BUILT FOR AI AGENTS",
+      "desc": "grep for images, built for AI agents",
+      "means": "YOUR WILDEST IDEA IS NOW ONE SENTENCE AWAY",
+      "boss": "Expensive editing software",
+      "script": "Ladies and gentlemen! visiongrep just dropped a new power! visiongrep: grep for images, built for AI agents! That means YOUR WILDEST IDEA IS NOW ONE SENTENCE AWAY! Expensive editing software? DEFEATED! THE CROWD GOES WILD!",
+      "source": "Product Hunt",
+      "sourceUrl": "https://www.producthunt.com/products/visiongrep",
+      "editor": "rules"
     }
   ],
   "seen": [
@@ -5039,7 +5058,18 @@
     "https://www.producthunt.com/products/reverse-api-engineer",
     "https://www.producthunt.com/products/t3-code",
     "https://www.producthunt.com/products/kineforge-walker",
-    "https://www.producthunt.com/products/elevenlabs-academy"
+    "https://www.producthunt.com/products/elevenlabs-academy",
+    "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+    "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+    "https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df",
+    "https://www.producthunt.com/products/grind-4",
+    "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+    "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "https://www.producthunt.com/products/visiongrep"
   ],
-  "lastRun": "2026-12-27T18:17:49+00:00"
+  "lastRun": "2026-12-28T23:06:22+00:00"
 }
