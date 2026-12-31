@@ -1,0 +1,40 @@
+[
+  {
+    "id": "0security-open-source-ai-agents-that-find-and-fix-security-h",
+    "date": "2026-12-31",
+    "category": "AGENTS",
+    "domain": "AUTONOMY",
+    "reach": 2,
+    "leap": 2,
+    "replace": 4,
+    "tool": "0security",
+    "url": "https://www.producthunt.com/products/0security",
+    "headline": "0SECURITY: OPEN SOURCE AI AGENTS THAT FIND AND FIX SECURITY HOLES",
+    "desc": "Open source AI agents that find and fix security holes",
+    "means": "YOUR BUSYWORK JUST GOT AUTOMATED",
+    "boss": "Copy-paste busywork",
+    "script": "WARNING! WARNING! 0security just dropped a new power! 0security: Open source AI agents that find and fix security holes! That means YOUR BUSYWORK JUST GOT AUTOMATED! Copy-paste busywork? DEFEATED! GAME ON!",
+    "source": "Product Hunt",
+    "sourceUrl": "https://www.producthunt.com/products/0security",
+    "editor": "rules"
+  },
+  {
+    "id": "unsloth-creative-studio-create-images-video-and-audio-with-l",
+    "date": "2026-12-31",
+    "category": "VIDEO",
+    "domain": "CREATIVE",
+    "reach": 2,
+    "leap": 2,
+    "replace": 2,
+    "tool": "Unsloth Creative Studio",
+    "url": "https://www.producthunt.com/products/unsloth",
+    "headline": "UNSLOTH CREATIVE STUDIO: CREATE IMAGES, VIDEO AND AUDIO WITH LOCAL AI",
+    "desc": "Create images, video and audio with local AI",
+    "means": "YOUR WILDEST IDEA IS NOW ONE SENTENCE AWAY",
+    "boss": "Hours of manual editing",
+    "script": "WARNING! WARNING! Unsloth Creative Studio just dropped a new power! Unsloth Creative Studio: Create images, video and audio with local AI! That means YOUR WILDEST IDEA IS NOW ONE SENTENCE AWAY! Hours of manual editing? DEFEATED! LEVEL UP!",
+    "source": "Product Hunt",
+    "sourceUrl": "https://www.producthunt.com/products/unsloth",
+    "editor": "rules"
+  }
+]
