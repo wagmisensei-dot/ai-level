@@ -1,0 +1,40 @@
+[
+  {
+    "id": "xiaomi-robotics-2-one-ai-model-for-200-real-world-robot-task",
+    "date": "2027-01-01",
+    "category": "ROBOTICS",
+    "domain": "PHYSICAL",
+    "reach": 2,
+    "leap": 2,
+    "replace": 3,
+    "tool": "Xiaomi-Robotics-2",
+    "url": "https://www.producthunt.com/products/xiaomi",
+    "headline": "XIAOMI-ROBOTICS-2: ONE AI MODEL FOR 200+ REAL-WORLD ROBOT TASKS",
+    "desc": "One AI model for 200+ real-world robot tasks",
+    "means": "THE PHYSICAL WORLD JUST GOT A LITTLE MORE AUTOMATED",
+    "boss": "Repetitive physical tasks",
+    "script": "Breaking news from the arena! Xiaomi-Robotics-2 just dropped a new power! Xiaomi-Robotics-2: One AI model for 200+ real-world robot tasks! That means THE PHYSICAL WORLD JUST GOT A LITTLE MORE AUTOMATED! Repetitive physical tasks? DEFEATED! LEVEL UP!",
+    "source": "Product Hunt",
+    "sourceUrl": "https://www.producthunt.com/products/xiaomi",
+    "editor": "rules"
+  },
+  {
+    "id": "skope-give-your-ai-agent-taste-in-design",
+    "date": "2027-01-01",
+    "category": "IMAGE",
+    "domain": "CREATIVE",
+    "reach": 2,
+    "leap": 2,
+    "replace": 3,
+    "tool": "Skope",
+    "url": "https://www.producthunt.com/products/skope-4",
+    "headline": "SKOPE: GIVE YOUR AI AGENT TASTE IN DESIGN",
+    "desc": "Skope: Give your AI agent taste in design",
+    "means": "YOU DON'T NEED A PRO EDITOR FOR THIS ANYMORE",
+    "boss": "Stock content subscriptions",
+    "script": "Ladies and gentlemen! Skope just dropped a new power! Skope: Give your AI agent taste in design! That means YOU DON'T NEED A PRO EDITOR FOR THIS ANYMORE! Stock content subscriptions? DEFEATED! GAME ON!",
+    "source": "Product Hunt",
+    "sourceUrl": "https://www.producthunt.com/products/skope-4",
+    "editor": "rules"
+  }
+]
